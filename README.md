@@ -26,14 +26,14 @@ The goal of this repository is not to build another high-level ML library, but t
 * **Naive Bayes:** Probabilistic classification using Bayes' theorem under strong conditional independence assumptions.
 * **Support Vector Machines (SVM):** Margin maximization and dual optimization foundations.
 * **Decision Trees:** Greedy recursive splitting using entropy, information gain, and tree depth constraints.
-* **Neural Network *(In Progress)*:** Forward propagation, backpropagation using chain rule gradients, activation functions, and cross-entropy loss.
+* **Neural Network:** Forward propagation, backpropagation using chain rule gradients, activation functions, and cross-entropy loss.
 
 ### Unsupervised Learning
 * **K-Means Clustering:** Iterative assignment and centroid updating via Lloyd's algorithm.
 * **Expectation-Maximization (EM):** Latent variable estimation and model parameter optimization.
 * **Principal Component Analysis (PCA):** Dimensionality reduction using covariance matrices and eigendecomposition.
 * **Independent Component Analysis (ICA):** Blind source separation maximizing non-Gaussianity.
-* **Factor Analysis *(In Progress)*:** Modeling observations with hidden continuous latent variables plus Gaussian noise via EM.
+* **Factor Analysis:** Modeling observations with hidden continuous latent variables plus Gaussian noise via EM.
 
 ---
 
